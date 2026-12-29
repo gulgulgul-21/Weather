@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_small_label">Weather · Small (2x2)</string>
+    <string name="widget_small_desc">Minimalist iOS-style current temperature, condition, and daily range.</string>
+    <string name="widget_medium_label">Weather · Hourly (4x2)</string>
+    <string name="widget_medium_desc">Current weather with a 6-hour forecast strip.</string>
+    <string name="widget_large_label">Weather · Forecast (4x4)</string>
+    <string name="widget_large_desc">Hourly weather paired with a 5-day forecast.</string>
+    <string name="widget_lock_label">Weather · Lock Screen</string>
+    <string name="widget_lock_desc">Compact translucent temperature and weather strip for Lock Screen and Home Screen.</string>
+</resources>
