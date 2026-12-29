@@ -8,6 +8,11 @@
   A modern, minimalist iOS-inspired weather app built with <strong>Flutter</strong>, powered by real-time <strong>Open-Meteo</strong> APIs (no API key required), featuring battery-conscious foreground-only GPS updates and native <strong>Home Screen &amp; Lock Screen Widgets</strong> for iOS and Android.
 </p>
 
+## Download Android APK (v1.0.0)
+
+- **[Weather-v1.0.0-arm64-v8a.apk](https://github.com/gulgulgul-21/Weather/raw/main/releases/Weather-v1.0.0-arm64-v8a.apk)** (19 MB — Recommended for modern 64-bit Android phones)
+- **[Weather-v1.0.0-armeabi-v7a.apk](https://github.com/gulgulgul-21/Weather/raw/main/releases/Weather-v1.0.0-armeabi-v7a.apk)** (16.6 MB — For older 32-bit Android phones)
+
 ---
 
 ## Highlights
